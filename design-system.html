@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design system, Christoph Helden</title>
+<meta name="description" content="Colours, type, grid, parts and movement of the Christoph Helden website, taken from his printed work.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/HankenGrotesk-Thin-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/system.css">
+</head>
+<body>
+<a class="skip" href="#colour">Skip to the content</a>
+<p class="hidden" role="status" data-status></p>
+<main>
+  <header class="cover cover--system" id="top">
+    <nav class="menu" aria-label="Sections"><a href="#type">Type</a><a href="#grid">Grid</a><a href="#stack-poses">Stack</a><a href="#parts">Parts</a><a href="#motion">Motion</a><a href="#voice">Voice</a><a href="index.html">Website</a></nav>
+    <h1>Design system</h1>
+    <p class="cover-line">Everything here comes out of the portfolio: the colours from the covers, the rhythm from the text column, the movement from paper.</p>
+    <section class="colour" id="colour" aria-label="Colour">
+      <ul class="papers">
+        <li style="--paper:#ffec00;--ink:#111111" class="open"><button type="button" data-copy="#ffec00" aria-label="Copy Yellow, #ffec00"><span class="band-row"><span>Yellow</span><span class="band-from">Cover of Designing Community</span><span class="band-ink">Ink <span class="hex">#111111</span>, contrast 15.5 to 1</span></span><span class="band-hex">#ffec00</span></button></li>
+        <li style="--paper:#3a429f;--ink:#ffffff"><button type="button" data-copy="#3a429f" aria-label="Copy Blue, #3a429f"><span class="band-row"><span>Blue</span><span class="band-from">Printing ink of Phase Null</span><span class="band-ink">Ink <span class="hex">#ffffff</span>, contrast 8.5 to 1</span></span><span class="band-hex">#3a429f</span></button></li>
+        <li style="--paper:#14e3da;--ink:#4a2a33"><button type="button" data-copy="#14e3da" aria-label="Copy Turquoise, #14e3da"><span class="band-row"><span>Turquoise</span><span class="band-from">Cover of Design in public spaces</span><span class="band-ink">Ink <span class="hex">#4a2a33</span>, contrast 7.8 to 1</span></span><span class="band-hex">#14e3da</span></button></li>
+        <li style="--paper:#eff0f4;--ink:#2b3a93"><button type="button" data-copy="#eff0f4" aria-label="Copy Plaster, #eff0f4"><span class="band-row"><span>Plaster</span><span class="band-from">Embossed cover of Stuck</span><span class="band-ink">Ink <span class="hex">#2b3a93</span>, contrast 8.7 to 1</span></span><span class="band-hex">#eff0f4</span></button></li>
+        <li style="--paper:#c74336;--ink:#ffffff"><button type="button" data-copy="#c74336" aria-label="Copy Red, #c74336"><span class="band-row"><span>Red</span><span class="band-from">Broadsheet of Plot</span><span class="band-ink">Ink <span class="hex">#ffffff</span>, contrast 4.9 to 1</span></span><span class="band-hex">#c74336</span></button></li>
+        <li style="--paper:#a8c44a;--ink:#1c2a12"><button type="button" data-copy="#a8c44a" aria-label="Copy Glass, #a8c44a"><span class="band-row"><span>Glass</span><span class="band-from">Rendering for 3d artifacting</span><span class="band-ink">Ink <span class="hex">#1c2a12</span>, contrast 7.7 to 1</span></span><span class="band-hex">#a8c44a</span></button></li>
+        <li style="--paper:#596166;--ink:#ffffff"><button type="button" data-copy="#596166" aria-label="Copy Studio, #596166"><span class="band-row"><span>Studio</span><span class="band-from">Backdrop of the portrait</span><span class="band-ink">Ink <span class="hex">#ffffff</span>, contrast 6.3 to 1</span></span><span class="band-hex">#596166</span></button></li>
+        <li style="--paper:#111111;--ink:#ffffff"><button type="button" data-copy="#111111" aria-label="Copy Ink, #111111"><span class="band-row"><span>Ink</span><span class="band-from">Text on every white page</span><span class="band-ink">Ink <span class="hex">#ffffff</span>, contrast 18.9 to 1</span></span><span class="band-hex">#111111</span></button></li>
+      </ul>
+    </section>
+  </header>
+
+  <section class="leaf sys-type" id="type" style="--paper:var(--white);--ink:#111">
+    <h2>Type</h2>
+    <p class="text sys-note">The larger the letter, the thinner its line. One family covers everything, and nothing is ever bold. The portfolio is set in Starter by Tobias Hönow. Until its web licence is there, Hanken Grotesk stands in, and Starter is already first in the font list.</p>
+    <p class="sample" data-sample aria-hidden="true">Aachen</p>
+    <div class="sizer">
+      <div class="steps" role="group" aria-label="Steps of the scale"><button type="button" data-size="202">Name<small>14 vw</small></button><button type="button" data-size="118">Title<small>8.2 vw</small></button><button type="button" data-size="34">Lead<small>2.35 vw</small></button><button type="button" data-size="18">Text<small>18 px</small></button><button type="button" data-size="15">Small<small>15 px</small></button></div>
+      <label class="hidden" for="size">Size of the sample</label>
+      <input id="size" type="range" min="15" max="320" value="202" data-size-range>
+      <p class="facts" data-readout></p>
+    </div>
+  </section>
+
+  <section class="leaf sys-grid" id="grid" style="--paper:var(--blue);--ink:var(--white)">
+    <h2>Grid</h2>
+    <div class="sys-note">
+      <p class="text">Vertical distances count in steps of 7 px. A line of text is 28 px high, and twelve columns carry every page. The W key shows the grid on any page of the site, as it does in InDesign.</p>
+      <button class="plain" type="button" data-grid aria-pressed="false">Show the grid here</button>
+    </div>
+    <ul class="spaces" aria-label="Distances"><li style="--n:var(--s1)"><span>14</span></li><li style="--n:var(--s2)"><span>28</span></li><li style="--n:var(--s3)"><span>56</span></li><li style="--n:var(--s4)"><span>112</span></li></ul>
+    <ul class="spreads" aria-label="Page types">
+          <li><svg viewBox="0 0 160 100" aria-hidden="true"><path class="sheet" d="M0 0h160v100H0z"/><path d="M0 0h160v100h-160zM0 0l160 100M160 0l-160 100"/></svg><span>Full</span><small>One photograph</small></li>
+          <li><svg viewBox="0 0 160 100" aria-hidden="true"><path class="sheet" d="M0 0h160v100H0z"/><path d="M0 0h80v100h-80zM0 0l80 100M80 0l-80 100M80 0h80v100h-80zM80 0l80 100M160 0l-80 100"/></svg><span>Halves</span><small>Two of equal weight</small></li>
+          <li><svg viewBox="0 0 160 100" aria-hidden="true"><path class="sheet" d="M0 0h160v100H0z"/><path d="M0 0h96v100h-96zM0 0l96 100M96 0l-96 100M96 0h64v100h-64zM96 0l64 100M160 0l-64 100"/></svg><span>Split</span><small>Two, and one leads</small></li>
+          <li><svg viewBox="0 0 160 100" aria-hidden="true"><path class="sheet" d="M0 0h160v100H0z"/><path d="M20 18h54v64h-54zM20 18l54 64M74 18l-54 64M86 18h54v64h-54zM86 18l54 64M140 18l-54 64"/></svg><span>Row</span><small>Objects on black</small></li>
+          <li><svg viewBox="0 0 160 100" aria-hidden="true"><path class="sheet" d="M0 0h160v100H0z"/><path d="M0 0h106v100h-106zM0 0l106 100M106 0l-106 100M114 62h40v30h-40zM114 62l40 30M154 62l-40 30"/></svg><span>Aside</span><small>A picture and a note</small></li>
+          <li><svg viewBox="0 0 160 100" aria-hidden="true"><path class="sheet" d="M0 0h160v100H0z"/><path d="M8 8h112v38h-112zM8 8l112 38M120 8l-112 38M40 54h112v38h-112zM40 54l112 38M152 54l-112 38"/></svg><span>Shift</span><small>Two open books</small></li>
+    </ul>
+  </section>
+
+  <section class="leaf sys-stack" id="stack-poses" style="--paper:var(--plaster);--ink:#111">
+    <h2>Stack</h2>
+    <p class="text sys-note" data-pose-text aria-live="polite">The closed book on the first screen. Every picture on the site is already in it.</p>
+    <div class="stage"><canvas data-stage role="img" aria-label="The stack of printed pages, shown in the chosen pose"></canvas></div>
+    <div class="poses" role="group" aria-label="Poses"><button type="button" aria-pressed="true" data-pose="pile" data-text="The closed book on the first screen. Every picture on the site is already in it.">Pile</button><button type="button" aria-pressed="false" data-pose="open" data-text="A hand on the pile opens one leaf. The others make room and stay in order.">Open</button><button type="button" aria-pressed="false" data-pose="page" data-text="The leaf fills the screen on the way to its page, so the picture never leaves your sight.">Page</button><button type="button" aria-pressed="false" data-pose="edge" data-text="While you read, the pile stands at the right edge, 22 px wide. The leaf you are on stands out.">Edge</button><button type="button" aria-pressed="false" data-pose="contents" data-text="The edge opens into a list of chapters. Tab reaches it, Escape closes it, and a thumb can slide along it.">Contents</button></div>
+  </section>
+
+  <section class="leaf sys-parts" id="parts" style="--paper:var(--white);--ink:#111">
+    <h2>Parts</h2>
+    <div class="part-list">
+        <article class="part"><div class="part-live"><p class="speech">Raum aneignen, Diskurs fördern, Gemeinschaft gestalten was made together with Tom Tietz and is shown under <a href="index.html#designing-community">Designing Community</a>, with the furniture and the book.</p></div><div class="part-text"><h3>Link</h3><p>A link is darker than the text around it. It has no line below it and no mark behind it. On hover the text around it steps back.</p><button class="plain" type="button" data-copy="&lt;p class=&quot;speech&quot;&gt;Text around &lt;a href=&quot;page.html&quot;&gt;a link&lt;/a&gt;.&lt;/p&gt;" data-said="Markup copied">Copy the markup</button></div></article>
+        <article class="part"><div class="part-live"><nav class="menu" aria-label="Sample menu"><a href="index.html#designing-community">Work</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav></div><div class="part-text"><h3>Menu</h3><p>As few words as the page can do with, on the website three. The word under the pointer stays, the others step back to 45 percent. The focus ring is a hairline, 5 px outside the word.</p><button class="plain" type="button" data-copy="&lt;nav class=&quot;menu&quot; aria-label=&quot;Main&quot;&gt;&lt;a href=&quot;#work&quot;&gt;Work&lt;/a&gt;&lt;a href=&quot;#about&quot;&gt;About&lt;/a&gt;&lt;/nav&gt;" data-said="Markup copied">Copy the markup</button></div></article>
+        <article class="part"><div class="part-live"><div class="word"><label for="sample-word">Give the machine a word.</label><input id="sample-word" type="text" placeholder="Plot" maxlength="24" autocomplete="off" spellcheck="false"></div></div><div class="part-text"><h3>Text field</h3><p>A label, a large thin word and one line. The line doubles on focus. The field never complains, it uses what it understands.</p><button class="plain" type="button" data-copy="&lt;div class=&quot;word&quot;&gt;&lt;label for=&quot;word&quot;&gt;Label&lt;/label&gt;&lt;input id=&quot;word&quot; type=&quot;text&quot;&gt;&lt;/div&gt;" data-said="Markup copied">Copy the markup</button></div></article>
+        <article class="part"><div class="part-live"><figure class="empty" style="--ratio:3/2"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L100 100M100 0L0 100"/></svg><figcaption>Workshop, 2400 × 1600 px</figcaption></figure></div><div class="part-text"><h3>Empty frame</h3><p>A picture that does not exist yet is shown as layout software shows it: a frame, two diagonals, the content and the size to deliver.</p><button class="plain" type="button" data-copy="&lt;figure class=&quot;empty&quot; style=&quot;--ratio:3/2&quot;&gt;&lt;svg viewBox=&quot;0 0 100 100&quot; preserveAspectRatio=&quot;none&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M0 0L100 100M100 0L0 100&quot;/&gt;&lt;/svg&gt;&lt;figcaption&gt;Content, 2400 × 1600 px&lt;/figcaption&gt;&lt;/figure&gt;" data-said="Markup copied">Copy the markup</button></div></article>
+        <article class="part"><div class="part-live"><div class="mini" style="--paper:var(--turquoise);--ink:var(--maroon)"><p class="mini-title" lang="de">Wie finde ich<br>meine Rolle?</p><p class="facts">Master’s project, 2025</p></div></div><div class="part-text"><h3>Coloured leaf</h3><p>Each project opens on a full screen in the colour of its printed piece: title, text, year. The pair of paper and ink is never mixed with another.</p><button class="plain" type="button" data-copy="&lt;section class=&quot;leaf&quot; style=&quot;--paper:var(--turquoise);--ink:var(--maroon)&quot;&gt;&lt;h2&gt;Title&lt;/h2&gt;&lt;p class=&quot;text&quot;&gt;Text&lt;/p&gt;&lt;p class=&quot;facts&quot;&gt;Year&lt;/p&gt;&lt;/section&gt;" data-said="Markup copied">Copy the markup</button></div></article>
+    </div>
+  </section>
+
+  <section class="leaf sys-motion" id="motion" style="--paper:var(--yellow);--ink:#111">
+    <h2>Motion</h2>
+    <div class="sys-note">
+      <p class="text">Paper is light and has a little spring in it. A tone changes in 140 ms, everything that moves takes 200 to 280 ms.</p>
+      <button class="plain" type="button" data-slow aria-pressed="false">Play ten times slower</button>
+    </div>
+    <ul class="moves">
+          <li><button type="button" class="move" style="--d:var(--base);--e:var(--settle)" aria-label="Play Settle"><span class="move-name">Settle</span><span class="move-text">220 ms, for a leaf that opens</span><svg class="curve" viewBox="-4 -34 108 142" aria-hidden="true"><path d="M0 100C16 0 30 0 100 0"/></svg><span class="track"><span class="sheet"></span></span></button></li>
+          <li><button type="button" class="move" style="--d:var(--slow);--e:var(--turn)" aria-label="Play Turn"><span class="move-name">Turn</span><span class="move-text">280 ms, for a leaf that goes to its page</span><svg class="curve" viewBox="-4 -34 108 142" aria-hidden="true"><path d="M0 100C65 100 20 0 100 0"/></svg><span class="track"><span class="sheet"></span></span></button></li>
+          <li><button type="button" class="move" style="--d:var(--slow);--e:var(--follow)" aria-label="Play Follow"><span class="move-name">Follow</span><span class="move-text">280 ms, for brackets and letters that overshoot</span><svg class="curve" viewBox="-4 -34 108 142" aria-hidden="true"><path d="M0 100C30 -55 50 0 100 0"/></svg><span class="track"><span class="sheet"></span></span></button></li>
+    </ul>
+  </section>
+
+  <section class="leaf sys-laws" id="laws" style="--paper:var(--white);--ink:#111">
+    <h2 class="hidden">Principles of movement and use</h2>
+    <p class="law" data-law-text aria-live="polite">When one leaf opens, its neighbours are squeezed and bend towards it.</p>
+    <ul class="law-list" aria-label="Principles"><li><button type="button" aria-pressed="true" data-law="When one leaf opens, its neighbours are squeezed and bend towards it.">Squash and stretch</button></li><li><button type="button" aria-pressed="false" data-law="Before a leaf turns to its page it draws in by a tenth, for 90 ms.">Anticipation</button></li><li><button type="button" aria-pressed="false" data-law="One leaf is open at a time, and the name steps back while a hand is on the pile.">Staging</button></li><li><button type="button" aria-pressed="false" data-law="The stack knows its poses. Everything between them is calculated.">Pose to pose</button></li><li><button type="button" aria-pressed="false" data-law="Page edges hang on a softer spring than the open leaf, so they arrive a moment later.">Follow through</button></li><li><button type="button" aria-pressed="false" data-law="A leaf turning to its page starts and ends slowly. Everything else answers at once and only ends slowly.">Slow in, slow out</button></li><li><button type="button" aria-pressed="false" data-law="A leaf in motion bends under the pointer, the way paper does.">Arcs</button></li><li><button type="button" aria-pressed="false" data-law="The brackets in Phase Null open with the pointer while the title keeps its place.">Secondary action</button></li><li><button type="button" aria-pressed="false" data-law="Each step takes between 90 and 280 ms.">Timing</button></li><li><button type="button" aria-pressed="false" data-law="The open leaf takes almost two thirds of the pile, far more than a thumb would manage.">Exaggeration</button></li><li><button type="button" aria-pressed="false" data-law="The embossed letters of Stuck are lit as a relief, and the pointer carries the lamp.">Solid drawing</button></li><li><button type="button" aria-pressed="false" data-law="The stack is 22 px wide and answers over 48. It lies on the edge of the screen, where the pointer stops by itself.">Fitts</button></li><li><button type="button" aria-pressed="false" data-law="A menu word is one line of text inside a field 52 px high.">Hit areas</button></li><li><button type="button" aria-pressed="false" data-law="The menu of the website holds three words, and the stack does the rest.">Hick</button></li><li><button type="button" aria-pressed="false" data-law="The contents list nine chapters and leave the pictures without names.">Miller</button></li><li><button type="button" aria-pressed="false" data-law="The stack answers in the next frame, because its pictures are loaded with the first screen.">Doherty</button></li><li><button type="button" aria-pressed="false" data-law="The word field accepts umlauts, emoji and stray spaces, and draws whatever it can.">Postel</button></li><li><button type="button" aria-pressed="false" data-law="Links, the back button and Escape do what they do everywhere else.">Jakob</button></li></ul>
+  </section>
+
+  <section class="leaf sys-voice" id="voice" style="--paper:var(--turquoise);--ink:var(--maroon)">
+    <h2>Voice</h2>
+    <div class="voices">
+      <p>Say what the piece is, how it was made and in which year. Titles stay in the language of the printed piece. Christoph speaks in the first person on one page only, and that is the page about him.</p>
+      <p>Pages carry one idea and leave the rest white. There are no arrows on links, no labels above headlines, no boxes around content, and no picture that was made up to fill a gap.</p>
+    </div>
+  </section>
+</main>
+<footer class="leaf leaf--contact sys-end" style="--paper:#111;--ink:var(--white)">
+  <p class="mail"><a href="tokens.json" download>tokens.json</a></p>
+  <p class="rights">All values of this page as design tokens, in the format of the W3C community group, for Figma and code.</p>
+  <nav class="end" aria-label="Footer"><a href="#top">Back to the top</a><a href="index.html">Website</a></nav>
+</footer>
+<div id="guides" aria-hidden="true"><div><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></div>
+<script src="js/book.js"></script>
+<script src="js/stack.js"></script>
+<script src="js/system.js"></script>
+</body>
+</html>
