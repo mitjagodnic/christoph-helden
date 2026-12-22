@@ -1,0 +1,72 @@
+/* Christoph Helden, design tokens.
+   Every colour is sampled from a photograph of the printed piece it is named after. */
+
+@font-face {
+  font-family: "Hanken Grotesk";
+  src: url("../fonts/HankenGrotesk-Thin-Regular.woff2") format("woff2");
+  font-weight: 100 400;
+  font-display: swap;
+}
+
+:root {
+  /* Papers and their inks */
+  --yellow: #ffec00;      /* Designing Community, cover */
+  --yellow-ink: #111111;
+  --blue: #3a429f;        /* Phase Null, newspaper ink */
+  --blue-ink: #ffffff;
+  --turquoise: #14e3da;   /* Design in public spaces, cover */
+  --maroon: #4a2a33;      /* Design in public spaces, second cover colour */
+  --plaster: #eff0f4;     /* Stuck, embossed cover */
+  --plaster-ink: #2b3a93; /* Stuck, printing ink */
+  --red: #c74336;         /* Plot, broadsheet */
+  --red-ink: #ffffff;
+  --glass: #a8c44a;       /* 3d artifacting, rendering */
+  --glass-ink: #1c2a12;
+  --studio: #596166;      /* Portrait backdrop */
+  --studio-ink: #ffffff;
+
+  /* Neutrals */
+  --white: #ffffff;
+  --black: #000000;
+  --ink: #111111;
+  --ink-soft: #616161;    /* text around a link: 6.2:1 on white, 3:1 against the link */
+  --hair: #c9cbd1;        /* hairlines, page edges */
+
+  /* Type: one family, thin at size, light in text */
+  --font: "Starter", "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --w-display: 170;
+  --w-lead: 230;
+  --w-text: 320;
+  --t-name: 14vw;
+  --t-title: clamp(2.35rem, 8.2vw, 10rem);
+  --t-lead: clamp(1.45rem, 2.35vw, 2.6rem);
+  --t-body: 1.125rem;
+  --t-small: 0.9375rem;
+
+  /* Rhythm: a 7px unit, a 28px text line */
+  --u: 7px;
+  --line: calc(var(--u) * 4);
+  --line-small: calc(var(--u) * 3);
+  --s1: calc(var(--u) * 2);
+  --s2: calc(var(--u) * 4);
+  --s3: calc(var(--u) * 8);
+  --s4: calc(var(--u) * 16);
+
+  /* Grid */
+  --margin: clamp(20px, 2.25vw, 40px);
+  --gutter: clamp(16px, 1.7vw, 28px);
+  --rail: 22px;
+  --edge: calc(var(--margin) + var(--rail)); /* right margin, clear of the stack */
+
+  /* Motion */
+  --fast: 140ms;
+  --base: 220ms;
+  --slow: 280ms;
+  --settle: cubic-bezier(0.16, 1, 0.3, 1);         /* slow out */
+  --turn: cubic-bezier(0.65, 0, 0.2, 1);           /* slow in, slow out */
+  --follow: cubic-bezier(0.3, 1.55, 0.5, 1);       /* overshoots, then settles */
+}
+
+@media (max-width: 720px) {
+  :root { --rail: 12px; --t-body: 1.0625rem; }
+}
